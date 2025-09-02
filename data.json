@@ -1,0 +1,78 @@
+{
+    "films": [
+        {
+            "id": 0,
+            "name": "Harry Potter and the Philosopher's Stone",
+            "description": "Harry Potter and the Philosopher's Stone (also known as Harry Potter and the Sorcerer's Stone in the United States) is a 2001 fantasy film directed by Chris Columbus and produced by David Heyman, from a screenplay by Steve Kloves, based on the 1997 novel of the same name by J. K. Rowling. It is the first instalment in the Harry Potter film series. The film stars Daniel Radcliffe as Harry Potter, with Rupert Grint as Ron Weasley, and Emma Watson as Hermione Granger. Its story follows Harry's first year at Hogwarts School of Witchcraft and Wizardry as he discovers that he is a famous wizard and begins his formal wizarding education.",
+            "rating": 7.1,
+            "genre": "Fantasy",
+            "actors": [
+                "Daniel Radcliffe",
+                "Rupert Grint",
+                "Emma Watson",
+                "John Cleese",
+                "Robbie Coltrane",
+                "Warwick Davis",
+                "Richard Griffiths",
+                "Richard Harris",
+                "Ian Hart",
+                "John Hurt",
+                "Alan Rickman",
+                "Fiona Shaw",
+                "Maggie Smith",
+                "Julie Walters"
+            ],
+            "poster": "https://upload.wikimedia.org/wikipedia/en/7/7a/Harry_Potter_and_the_Philosopher%27s_Stone_banner.jpg"
+        },
+        {
+            "id": 1,
+            "name": "Garfield: The Movie",
+            "description": "Garfield: The Movie is a 2004 American comedy film based on Jim Davis' comic strip Garfield. Directed by Peter Hewitt and written by Joel Cohen and Alec Sokolow, it stars Breckin Meyer as Jon Arbuckle, Jennifer Love Hewitt as Dr. Liz Wilson and features Bill Murray as the voice of Garfield, who was created with computer-generated imagery.",
+            "rating": 3.52,
+            "genre": "Fantasy",
+            "actors": [
+                "Breckin Meyer",
+                "Jennifer Love Hewitt",
+                "Stephen Tobolowsky",
+                "Bill Murray"
+            ],
+            "poster": "https://upload.wikimedia.org/wikipedia/en/thumb/e/eb/Garfield_ver6.jpg/220px-Garfield_ver6.jpg"
+        },
+        {
+            "id": 2,
+            "name": "The Chronicles Of Narnia",
+            "description": "The Chronicles of Narnia is a fantasy film series based on the novels by C. S. Lewis. The story takes place in the magical land of Narnia, where mythical creatures, talking animals, and great battles between good and evil unfold. It begins when the Pevensie children—Lucy, Edmund, Susan, and Peter—discover a wardrobe that serves as a portal into Narnia. There they meet the lion Aslan and join the fight against the White Witch, who has cast the land into eternal winter. The films combine adventure, magic, and symbolic themes, exploring courage, faith, friendship, and hope.",
+            "rating": 6.9,
+            "genre": "Fantasy",
+            "actors": [
+                "Georgie Henley",
+                "Skandar Keynes",
+                "Anna Popplewell",
+                "William Moseley",
+                "Tilda Swinton",
+                "James McAvoy",
+                "Liam Neeson",
+                "Jim Broadbent"
+            ],
+            "poster": "https://uaserials.com/posters/7836.jpg"
+        },
+        {
+            "id": 3,
+            "name": "Shrek",
+            "description": "Shrek (2001) is an animated fantasy comedy film directed by Andrew Adamson and Vicky Jenson. The story follows Shrek, a grumpy and reclusive ogre who lives peacefully in his swamp until his home is overrun by fairy-tale creatures banished by the evil Lord Farquaad. To reclaim his swamp, Shrek reluctantly sets out on a journey with a talkative Donkey to confront Farquaad and rescue Princess Fiona, who is hiding a secret of her own. Along the way, Shrek learns about friendship, love, and the importance of accepting oneself. The film combines humor, adventure, and heartwarming moments, appealing to both children and adults.",
+            "rating": 7.8,
+            "genre": "Animation",
+            "actors": [
+                "Mike Myers",
+                " Eddie Murphy",
+                " Cameron Diaz",
+                " John Lithgow",
+                " Vincent Cassel",
+                " Conrad Vernon",
+                " Chris Miller",
+                " Cody Cameron"
+            ],
+            "poster": "https://upload.wikimedia.org/wikipedia/ru/thumb/3/39/Shrek.jpg/960px-Shrek.jpg"
+        }
+    ]
+}
